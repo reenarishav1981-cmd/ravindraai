@@ -1,0 +1,14 @@
+name: "Smart Email + Task Assistant"
+version: "1.0.0"
+description: "An OpenEnv environment for an AI agent to triage emails, schedule tasks, and prioritize them under conflicting conditions."
+author: "Hackathon Participant"
+spec_version: "1.0"
+tags:
+  - email
+  - scheduling
+  - prioritization
+  - agents
+tasks:
+  - easy
+  - medium
+  - hard
